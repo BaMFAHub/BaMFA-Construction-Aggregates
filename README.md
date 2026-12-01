@@ -1,13 +1,45 @@
-# BaMFA: Construction Aggregates
+The study uses BaMFA methodology for reconciliation of the available data to quantify uncertainty and improve the reliability of the quantitative results.
+This repository comprises input stocks and flows data ('.txt' files), model components, and the model runcode ('runaggregatemodel').
+<br>
+<br>
 
-Bayesian material flow analysis of the construction aggregate cycle in England.
+**System requirements**
 
-[BaMFAHub](https://bamfahub.github.io/) · [Releases](https://github.com/BaMFAHub/BaMFA-Construction-Aggregates/releases)
+The codebase was operated through the probabilistic programming library PyMC v5.10.3 and the Jupyter Notebook programming environment.
+Python v3.11.7 was used.
+<br>
+<br>
 
-<!-- Add installation and usage instructions here when the code is added. -->
+**Python dependencies used:**
 
-## Related publications
+<li>pymc
+<li>arviz
+<li>pandas
+<li>numpy
+<li>math
+<li>random
+<li>matplotlib
+<br>
+<br>
 
-Mason, A. R., Bide, T., Wang, J., Morley, J., Arora, M., Yayla, A., Stegemann, J. A., & Myers, R. J. (2025). Bayesian material flow analysis of the construction aggregate cycle in England. *Resources, Conservation and Recycling, 215*, Article 108135. https://doi.org/10.1016/j.resconrec.2025.108135
+**Coding environment**
 
-Mason, A. R., Bide, T., Myers, R. J., & Stegemann, J. A. (2026). Bayesian material flow analysis and life cycle assessment reveal decarbonisation and land use trade-off in England’s cement and concrete sector. *Journal of Cleaner Production, 574*, Article 149045. https://doi.org/10.1016/j.jclepro.2026.149045
+The environment used to run the model through Conda is provided as a .yml file: 'BaMFA_Eng19_aggs.yml'
+This contains all packages and dependencies in the versions employed in our case study, for increased repeatability.
+<br>
+To import to Conda: 
+<li> Save the .yml file to the Conda directory/location you use 
+<li> Run the following code in the terminal: conda env create -f BaMFA_Eng19_aggs.yml
+<br>
+  <br>
+Run the following code in the terminal to view a list of your environments: conda info --envs
+The environment 'BaMFA_Eng19_aggs' should be included.
+<br>
+  <br>
+Guidance on creating a python environment from .yml files can be found at https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html
+<br>
+<br>
+
+**Model runtime**
+
+Runtime for the England (2019) dataset was approximately 40 minutes. This may vary. 
