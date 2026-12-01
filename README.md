@@ -1,45 +1,61 @@
-The study uses BaMFA methodology for reconciliation of the available data to quantify uncertainty and improve the reliability of the quantitative results.
-This repository comprises input stocks and flows data ('.txt' files), model components, and the model runcode ('runaggregatemodel').
-<br>
-<br>
+# BaMFA: Construction Aggregates
 
-**System requirements**
+Bayesian material flow analysis of the construction aggregate cycle in England.
 
-The codebase was operated through the probabilistic programming library PyMC v5.10.3 and the Jupyter Notebook programming environment.
-Python v3.11.7 was used.
-<br>
-<br>
+[BaMFAHub](https://bamfahub.github.io/) · [Releases](https://github.com/BaMFAHub/BaMFA-Construction-Aggregates/releases)
 
-**Python dependencies used:**
+## Related publications
 
-<li>pymc
-<li>arviz
-<li>pandas
-<li>numpy
-<li>math
-<li>random
-<li>matplotlib
-<br>
-<br>
+Mason, A. R., Bide, T., Wang, J., Morley, J., Arora, M., Yayla, A., Stegemann, J. A., & Myers, R. J. (2025). Bayesian material flow analysis of the construction aggregate cycle in England. *Resources, Conservation and Recycling, 215*, Article 108135. https://doi.org/10.1016/j.resconrec.2025.108135
 
-**Coding environment**
+Mason, A. R., Bide, T., Myers, R. J., & Stegemann, J. A. (2026). Bayesian material flow analysis and life cycle assessment reveal decarbonisation and land use trade-off in England’s cement and concrete sector. *Journal of Cleaner Production, 574*, Article 149045. https://doi.org/10.1016/j.jclepro.2026.149045
 
-The environment used to run the model through Conda is provided as a .yml file: 'BaMFA_Eng19_aggs.yml'
-This contains all packages and dependencies in the versions employed in our case study, for increased repeatability.
-<br>
-To import to Conda: 
-<li> Save the .yml file to the Conda directory/location you use 
-<li> Run the following code in the terminal: conda env create -f BaMFA_Eng19_aggs.yml
-<br>
-  <br>
-Run the following code in the terminal to view a list of your environments: conda info --envs
-The environment 'BaMFA_Eng19_aggs' should be included.
-<br>
-  <br>
-Guidance on creating a python environment from .yml files can be found at https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html
-<br>
-<br>
+## Model documentation
 
-**Model runtime**
+The study uses BaMFA methodology for reconciliation of the available data to quantify uncertainty and improve the reliability of the quantitative results. The repository contains input stock and flow data (`.txt` files), model components, and the model notebook (`runaggregatemodel.ipynb`).
 
-Runtime for the England (2019) dataset was approximately 40 minutes. This may vary. 
+### System requirements
+
+The original codebase used Python 3.11.7, PyMC 5.10.3, and Jupyter Notebook.
+
+### Python dependencies
+
+- `pymc`
+- `arviz`
+- `pandas`
+- `numpy`
+- `matplotlib`
+
+The code also uses the Python standard library modules `math` and `random`.
+
+### Coding environment
+
+The original Conda environment is provided in [`BaMFA_Eng19_aggs.yml`](BaMFA_Eng19_aggs.yml). It records the package versions used in the case study.
+
+From the repository root, create the environment:
+
+```bash
+conda env create -f BaMFA_Eng19_aggs.yml
+```
+
+List the available environments:
+
+```bash
+conda info --envs
+```
+
+The environment name in the supplied YAML file is `pymc_env`. The file contains platform-specific dependencies and the original Windows environment path; these may require adjustment on other systems.
+
+See the [Conda environment management guide](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) for further information.
+
+### Model runtime
+
+The reported runtime for the England (2019) dataset was approximately 40 minutes. Runtime varies with hardware and configuration.
+
+## Source and licence
+
+Original repository: [arm319/aggregates_BaMFA_England_2019](https://github.com/arm319/aggregates_BaMFA_England_2019).
+
+Source commit: [`02688f1`](https://github.com/arm319/aggregates_BaMFA_England_2019/commit/02688f1be181e06e7c29cda7b4e68aa7a4239456).
+
+The original software is distributed under the [MIT License](LICENSE).
